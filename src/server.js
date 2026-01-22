@@ -17,9 +17,6 @@ app.use((req, res, next) => {
 app.use("/auth", authRoutes);
 app.use("/users", userRoutes);
 
-// app.get("/profile", authMiddleware, (req, res) => {
-//   res.json({ message: `Hello ${req.user.username}` });
-// });
 const PORT = process.env.PORT || 5000; // fallback if env not loaded
 
 app.listen(PORT, () => {
