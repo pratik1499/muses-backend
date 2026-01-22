@@ -1,7 +1,6 @@
 require("dotenv").config();
 const express = require("express");
 const authRoutes = require("./routes/auth");
-// const authMiddleware = require("./middleware/authMiddleware");
 const userRoutes = require("./modules/users/user.routes");
 
 const app = express();
